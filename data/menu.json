@@ -572,7 +572,10 @@
           "type": "free",
           "text": "Zuppa e stracchino"
         },
-        "dinner": null
+        "dinner": {
+          "type": "free",
+          "text": "Marta cena fuori"
+        }
       },
       "tuesday": {
         "lunch": null,
