@@ -616,6 +616,39 @@
         "lunch": null,
         "dinner": null
       }
+    },
+    "2026-12-07": {
+      "monday": {
+        "lunch": {
+          "type": "free",
+          "text": "Frittata e insalata"
+        },
+        "dinner": null
+      },
+      "tuesday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "wednesday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "thursday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "friday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "saturday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "sunday": {
+        "lunch": null,
+        "dinner": null
+      }
     }
   },
   "settings": {
