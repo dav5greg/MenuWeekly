@@ -657,7 +657,10 @@
           "type": "free",
           "text": "Pasticcio"
         },
-        "dinner": null
+        "dinner": {
+          "type": "free",
+          "text": "Medaglioni di verdure"
+        }
       },
       "saturday": {
         "lunch": null,
