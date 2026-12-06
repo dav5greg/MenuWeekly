@@ -638,7 +638,10 @@
         "dinner": null
       },
       "friday": {
-        "lunch": null,
+        "lunch": {
+          "type": "free",
+          "text": "Pasticcio"
+        },
         "dinner": null
       },
       "saturday": {
