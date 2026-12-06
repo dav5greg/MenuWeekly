@@ -623,7 +623,10 @@
           "type": "free",
           "text": "Frittata e insalata"
         },
-        "dinner": null
+        "dinner": {
+          "type": "dish",
+          "dishId": "ezt94fpv0q5mv3rpnwl"
+        }
       },
       "tuesday": {
         "lunch": null,
