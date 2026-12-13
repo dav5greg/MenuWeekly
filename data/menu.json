@@ -712,10 +712,7 @@
           "type": "dish",
           "dishId": "4yuyjrwxhc8mv3rp6yw"
         },
-        "dinner": {
-          "type": "dish",
-          "dishId": "bzvdiu6mfzmv3rszq7"
-        }
+        "dinner": null
       },
       "thursday": {
         "lunch": {
