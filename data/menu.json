@@ -706,7 +706,10 @@
         "dinner": null
       },
       "friday": {
-        "lunch": null,
+        "lunch": {
+          "type": "dish",
+          "dishId": "iwllt0rzbdfmv3rp32l"
+        },
         "dinner": null
       },
       "saturday": {
