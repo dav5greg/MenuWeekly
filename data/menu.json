@@ -84,6 +84,11 @@
       "id": "ppcwsh7fegimxm85lcl",
       "title": "Pizza fatta in casa",
       "needsFreezer": false
+    },
+    {
+      "id": "nob6mj70c5nmxm87sw5",
+      "title": "Pollo pronto",
+      "needsFreezer": false
     }
   ],
   "weeks": {
