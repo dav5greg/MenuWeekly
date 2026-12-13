@@ -712,7 +712,10 @@
           "type": "dish",
           "dishId": "4yuyjrwxhc8mv3rp6yw"
         },
-        "dinner": null
+        "dinner": {
+          "type": "free",
+          "text": "Soul kitchen"
+        }
       },
       "thursday": {
         "lunch": {
