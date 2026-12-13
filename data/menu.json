@@ -74,6 +74,11 @@
       "id": "08n6fbkx330pmw2gigl2",
       "title": "Thè e biscotti",
       "needsFreezer": false
+    },
+    {
+      "id": "e338sweatokmxm84k2y",
+      "title": "Passato di verdure",
+      "needsFreezer": false
     }
   ],
   "weeks": {
@@ -661,6 +666,36 @@
           "type": "free",
           "text": "Medaglioni di verdure"
         }
+      },
+      "saturday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "sunday": {
+        "lunch": null,
+        "dinner": null
+      }
+    },
+    "2026-12-14": {
+      "monday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "tuesday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "wednesday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "thursday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "friday": {
+        "lunch": null,
+        "dinner": null
       },
       "saturday": {
         "lunch": null,
