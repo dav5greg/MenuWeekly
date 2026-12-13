@@ -678,7 +678,10 @@
     },
     "2026-12-14": {
       "monday": {
-        "lunch": null,
+        "lunch": {
+          "type": "dish",
+          "dishId": "e338sweatokmxm84k2y"
+        },
         "dinner": null
       },
       "tuesday": {
