@@ -766,13 +766,10 @@
       },
       "wednesday": {
         "lunch": {
-          "type": "dish",
-          "dishId": "4yuyjrwxhc8mv3rp6yw"
-        },
-        "dinner": {
           "type": "free",
           "text": "Soul kitchen"
-        }
+        },
+        "dinner": null
       },
       "thursday": {
         "lunch": {
