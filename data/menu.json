@@ -748,38 +748,23 @@
     },
     "2026-12-21": {
       "monday": {
-        "lunch": {
-          "type": "dish",
-          "dishId": "e338sweatokmxm84k2y"
-        },
+        "lunch": null,
         "dinner": null
       },
       "tuesday": {
-        "lunch": {
-          "type": "dish",
-          "dishId": "bkv75wdtt2cmv3rpc77"
-        },
+        "lunch": null,
         "dinner": null
       },
       "wednesday": {
-        "lunch": {
-          "type": "dish",
-          "dishId": "4yuyjrwxhc8mv3rp6yw"
-        },
+        "lunch": null,
         "dinner": null
       },
       "thursday": {
-        "lunch": {
-          "type": "dish",
-          "dishId": "2twnatbumkomux5pufa"
-        },
+        "lunch": null,
         "dinner": null
       },
       "friday": {
-        "lunch": {
-          "type": "dish",
-          "dishId": "iwllt0rzbdfmv3rp32l"
-        },
+        "lunch": null,
         "dinner": null
       },
       "saturday": {
