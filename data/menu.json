@@ -752,23 +752,38 @@
           "type": "dish",
           "dishId": "0wmr4r2vj5fmw2ghuhl"
         },
-        "dinner": null
+        "dinner": {
+          "type": "dish",
+          "dishId": "nob6mj70c5nmxm87sw5"
+        }
       },
       "tuesday": {
         "lunch": null,
-        "dinner": null
+        "dinner": {
+          "type": "dish",
+          "dishId": "2twnatbumkomux5pufa"
+        }
       },
       "wednesday": {
         "lunch": null,
-        "dinner": null
+        "dinner": {
+          "type": "free",
+          "text": "Soul kitchen"
+        }
       },
       "thursday": {
         "lunch": null,
-        "dinner": null
+        "dinner": {
+          "type": "dish",
+          "dishId": "ppcwsh7fegimxm85lcl"
+        }
       },
       "friday": {
         "lunch": null,
-        "dinner": null
+        "dinner": {
+          "type": "dish",
+          "dishId": "bzvdiu6mfzmv3rszq7"
+        }
       },
       "saturday": {
         "lunch": null,
