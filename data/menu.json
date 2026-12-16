@@ -749,44 +749,23 @@
     "2026-12-21": {
       "monday": {
         "lunch": null,
-        "dinner": {
-          "type": "dish",
-          "dishId": "nob6mj70c5nmxm87sw5"
-        }
+        "dinner": null
       },
       "tuesday": {
         "lunch": null,
-        "dinner": {
-          "type": "dish",
-          "dishId": "2twnatbumkomux5pufa"
-        }
+        "dinner": null
       },
       "wednesday": {
-        "lunch": {
-          "type": "free",
-          "text": "Soul kitchen"
-        },
+        "lunch": null,
         "dinner": null
       },
       "thursday": {
-        "lunch": {
-          "type": "dish",
-          "dishId": "2twnatbumkomux5pufa"
-        },
-        "dinner": {
-          "type": "dish",
-          "dishId": "ppcwsh7fegimxm85lcl"
-        }
+        "lunch": null,
+        "dinner": null
       },
       "friday": {
-        "lunch": {
-          "type": "dish",
-          "dishId": "iwllt0rzbdfmv3rp32l"
-        },
-        "dinner": {
-          "type": "dish",
-          "dishId": "bzvdiu6mfzmv3rszq7"
-        }
+        "lunch": null,
+        "dinner": null
       },
       "saturday": {
         "lunch": null,
