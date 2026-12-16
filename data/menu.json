@@ -745,6 +745,39 @@
         "lunch": null,
         "dinner": null
       }
+    },
+    "2026-12-21": {
+      "monday": {
+        "lunch": {
+          "type": "dish",
+          "dishId": "0wmr4r2vj5fmw2ghuhl"
+        },
+        "dinner": null
+      },
+      "tuesday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "wednesday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "thursday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "friday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "saturday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "sunday": {
+        "lunch": null,
+        "dinner": null
+      }
     }
   },
   "settings": {
