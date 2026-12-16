@@ -748,24 +748,54 @@
     },
     "2026-12-21": {
       "monday": {
-        "lunch": null,
-        "dinner": null
+        "lunch": {
+          "type": "dish",
+          "dishId": "e338sweatokmxm84k2y"
+        },
+        "dinner": {
+          "type": "dish",
+          "dishId": "nob6mj70c5nmxm87sw5"
+        }
       },
       "tuesday": {
-        "lunch": null,
-        "dinner": null
+        "lunch": {
+          "type": "dish",
+          "dishId": "bkv75wdtt2cmv3rpc77"
+        },
+        "dinner": {
+          "type": "dish",
+          "dishId": "2twnatbumkomux5pufa"
+        }
       },
       "wednesday": {
-        "lunch": null,
-        "dinner": null
+        "lunch": {
+          "type": "dish",
+          "dishId": "4yuyjrwxhc8mv3rp6yw"
+        },
+        "dinner": {
+          "type": "free",
+          "text": "Soul kitchen"
+        }
       },
       "thursday": {
-        "lunch": null,
-        "dinner": null
+        "lunch": {
+          "type": "dish",
+          "dishId": "2twnatbumkomux5pufa"
+        },
+        "dinner": {
+          "type": "dish",
+          "dishId": "ppcwsh7fegimxm85lcl"
+        }
       },
       "friday": {
-        "lunch": null,
-        "dinner": null
+        "lunch": {
+          "type": "dish",
+          "dishId": "iwllt0rzbdfmv3rp32l"
+        },
+        "dinner": {
+          "type": "dish",
+          "dishId": "bzvdiu6mfzmv3rszq7"
+        }
       },
       "saturday": {
         "lunch": null,
