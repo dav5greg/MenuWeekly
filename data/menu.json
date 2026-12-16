@@ -760,15 +760,15 @@
           "dishId": "2twnatbumkomux5pufa"
         },
         "dinner": {
-          "type": "dish",
-          "dishId": "e338sweatokmxm84k2y"
+          "type": "free",
+          "text": "Soul kitchen"
         }
       },
       "wednesday": {
         "lunch": null,
         "dinner": {
-          "type": "free",
-          "text": "Soul kitchen"
+          "type": "dish",
+          "dishId": "e338sweatokmxm84k2y"
         }
       },
       "thursday": {
