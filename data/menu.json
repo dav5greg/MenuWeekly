@@ -758,10 +758,7 @@
         }
       },
       "tuesday": {
-        "lunch": {
-          "type": "dish",
-          "dishId": "bkv75wdtt2cmv3rpc77"
-        },
+        "lunch": null,
         "dinner": {
           "type": "dish",
           "dishId": "2twnatbumkomux5pufa"
