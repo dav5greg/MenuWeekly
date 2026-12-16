@@ -762,11 +762,11 @@
         }
       },
       "wednesday": {
-        "lunch": null,
-        "dinner": {
+        "lunch": {
           "type": "free",
           "text": "Soul kitchen"
-        }
+        },
+        "dinner": null
       },
       "thursday": {
         "lunch": {
