@@ -748,17 +748,17 @@
     },
     "2026-12-21": {
       "monday": {
-        "lunch": null,
+        "lunch": {
+          "type": "dish",
+          "dishId": "e338sweatokmxm84k2y"
+        },
         "dinner": {
           "type": "dish",
           "dishId": "nob6mj70c5nmxm87sw5"
         }
       },
       "tuesday": {
-        "lunch": {
-          "type": "dish",
-          "dishId": "e338sweatokmxm84k2y"
-        },
+        "lunch": null,
         "dinner": {
           "type": "dish",
           "dishId": "2twnatbumkomux5pufa"
