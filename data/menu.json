@@ -892,6 +892,32 @@
           "checked": true
         }
       ]
+    },
+    {
+      "id": "yrehhf20ejmydmhks5",
+      "name": "Lista spesa 4",
+      "items": [
+        {
+          "id": "ig3mtozgutfmydmhks5",
+          "name": "Prova 2",
+          "checked": false
+        },
+        {
+          "id": "xhnbyzxpvgmydmhks5",
+          "name": "Prova 1",
+          "checked": true
+        },
+        {
+          "id": "swhnw4ujpctmydmhks5",
+          "name": "Prova 3",
+          "checked": false
+        },
+        {
+          "id": "19zzxa7yz7kmydmhks5",
+          "name": "Prova 0",
+          "checked": true
+        }
+      ]
     }
   ]
 }
