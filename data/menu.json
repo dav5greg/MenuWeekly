@@ -844,7 +844,13 @@
     {
       "id": "rc8wjecl5smydltvgu",
       "name": "Lista spesa 2",
-      "items": []
+      "items": [
+        {
+          "id": "td8la7pjllmydlyysn",
+          "name": "Prova",
+          "checked": false
+        }
+      ]
     }
   ]
 }
