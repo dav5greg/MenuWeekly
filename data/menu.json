@@ -844,18 +844,7 @@
     {
       "id": "rc8wjecl5smydltvgu",
       "name": "Lista Bagigi",
-      "items": [
-        {
-          "id": "ur31lk7f66mydm220w",
-          "name": "Prova 2",
-          "checked": true
-        },
-        {
-          "id": "hv5w2nhzr0rmydm6vl8",
-          "name": "Prova 3",
-          "checked": true
-        }
-      ]
+      "items": []
     },
     {
       "id": "rr0x7g6xzodmydn3117",
