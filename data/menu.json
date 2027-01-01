@@ -805,9 +805,46 @@
         "lunch": null,
         "dinner": null
       }
+    },
+    "2027-01-04": {
+      "monday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "tuesday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "wednesday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "thursday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "friday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "saturday": {
+        "lunch": null,
+        "dinner": null
+      },
+      "sunday": {
+        "lunch": null,
+        "dinner": null
+      }
     }
   },
   "settings": {
     "showWeekend": false
-  }
+  },
+  "shoppingLists": [
+    {
+      "id": "rc8wjecl5smydltvgu",
+      "name": "Lista spesa",
+      "items": []
+    }
+  ]
 }
