@@ -866,6 +866,32 @@
           "checked": true
         }
       ]
+    },
+    {
+      "id": "mt9mllujremydmcaaw",
+      "name": "Lista spesa 2 (copia)",
+      "items": [
+        {
+          "id": "2b6bhth16yemydmcaaw",
+          "name": "Prova 2",
+          "checked": false
+        },
+        {
+          "id": "ynwx6y8hwgmydmcaaw",
+          "name": "Prova 1",
+          "checked": true
+        },
+        {
+          "id": "bjaiawlw9nmydmcaaw",
+          "name": "Prova 3",
+          "checked": false
+        },
+        {
+          "id": "or2h1xdrwvmydmcaaw",
+          "name": "Prova 0",
+          "checked": true
+        }
+      ]
     }
   ]
 }
