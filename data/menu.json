@@ -2136,7 +2136,193 @@
     {
       "id": "d5jap9lxotomydnyp5r",
       "name": "Lista Viaggio",
-      "items": []
+      "items": [
+        {
+          "id": "viaggio_mydondue_0",
+          "name": "borraccia",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_1",
+          "name": "salvaslip",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_2",
+          "name": "medicine",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_3",
+          "name": "acqua",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_4",
+          "name": "pigiami",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_5",
+          "name": "spazzolino da denti",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_6",
+          "name": "trucco",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_7",
+          "name": "calzini",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_8",
+          "name": "caricabatterie vari",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_9",
+          "name": "dentifricio",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_a",
+          "name": "magliette",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_b",
+          "name": "biancheria intima",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_c",
+          "name": "deodorante",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_d",
+          "name": "detergente intimo",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_e",
+          "name": "kindle",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_f",
+          "name": "k-way",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_g",
+          "name": "portafoglio, patente, carta d'identità",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_h",
+          "name": "orologio",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_i",
+          "name": "felpa",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_j",
+          "name": "pantaloncini/flanella",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_k",
+          "name": "federe per roba sporca",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_l",
+          "name": "doppie ciabatte",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_m",
+          "name": "deodorante scarpe",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_n",
+          "name": "jeans",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_o",
+          "name": "scarpe",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_p",
+          "name": "cibo",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_q",
+          "name": "shampoo",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_r",
+          "name": "piastra",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_s",
+          "name": "phon",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_t",
+          "name": "crema solare",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_u",
+          "name": "costumi",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_v",
+          "name": "cappello",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_w",
+          "name": "maglione",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_x",
+          "name": "vestiti da casa",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_y",
+          "name": "scarpe trekking",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_z",
+          "name": "balsamo per capelli",
+          "checked": false
+        },
+        {
+          "id": "viaggio_mydondue_10",
+          "name": "bagnoschiuma (olio della macchina)",
+          "checked": false
+        }
+      ]
     }
   ]
 }
