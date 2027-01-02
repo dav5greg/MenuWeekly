@@ -2170,7 +2170,7 @@
         {
           "id": "viaggio_mydondue_6",
           "name": "trucco",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_7",
@@ -2305,7 +2305,7 @@
         {
           "id": "viaggio_mydondue_x",
           "name": "vestiti da casa",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_y",
