@@ -2165,7 +2165,7 @@
         {
           "id": "viaggio_mydondue_5",
           "name": "spazzolino da denti",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_6",
@@ -2260,7 +2260,7 @@
         {
           "id": "viaggio_mydondue_o",
           "name": "scarpe",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_p",
@@ -2270,7 +2270,7 @@
         {
           "id": "viaggio_mydondue_q",
           "name": "shampoo",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_r",
@@ -2310,7 +2310,7 @@
         {
           "id": "viaggio_mydondue_y",
           "name": "scarpe trekking",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_z",
