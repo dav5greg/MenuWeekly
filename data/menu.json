@@ -1703,22 +1703,22 @@
         {
           "id": "bagigi_mydnwl5z_4r",
           "name": "vitello tonnato",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_4s",
           "name": "wurstel",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_4t",
           "name": "yogurt",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_4u",
           "name": "zucchero a velo",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_0_mydo5v0y",
@@ -2078,7 +2078,7 @@
         {
           "id": "bagigi_full_1z_mydo5v0z",
           "name": "wc net",
-          "checked": false
+          "checked": true
         }
       ]
     },
