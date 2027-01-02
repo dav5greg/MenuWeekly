@@ -893,27 +893,27 @@
         {
           "id": "bagigi_mydnwl5z_9",
           "name": "balsen",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_a",
           "name": "barrette ai cereali",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_b",
           "name": "birra",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_c",
           "name": "biscotti Greg",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_d",
           "name": "biscotti Marta",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_e",
@@ -1778,22 +1778,22 @@
         {
           "id": "bagigi_full_b_mydo5v0y",
           "name": "batterie",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_c_mydo5v0y",
           "name": "bialcol",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_d_mydo5v0y",
           "name": "bibite",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_e_mydo5v0y",
           "name": "bicarbonato",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_f_mydo5v0y",
