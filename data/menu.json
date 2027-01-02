@@ -948,22 +948,22 @@
         {
           "id": "bagigi_mydnwl5z_k",
           "name": "capperi",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_l",
           "name": "caramelle",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_m",
           "name": "carne",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_n",
           "name": "carote",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_o",
@@ -1803,7 +1803,7 @@
         {
           "id": "bagigi_full_g_mydo5v0z",
           "name": "candeggina",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_h_mydo5v0z",
