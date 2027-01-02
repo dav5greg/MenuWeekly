@@ -2210,12 +2210,12 @@
         {
           "id": "viaggio_mydondue_e",
           "name": "kindle",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_f",
           "name": "k-way",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_g",
@@ -2230,7 +2230,7 @@
         {
           "id": "viaggio_mydondue_i",
           "name": "felpa",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_j",
@@ -2255,7 +2255,7 @@
         {
           "id": "viaggio_mydondue_n",
           "name": "jeans",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_o",
