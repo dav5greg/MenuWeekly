@@ -1013,37 +1013,37 @@
         {
           "id": "bagigi_mydnwl5z_x",
           "name": "cous cous",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_y",
           "name": "crackers",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_z",
           "name": "crauti",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_10",
           "name": "crostini",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_11",
           "name": "cubetti salsiccia",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_12",
           "name": "cubetti speck",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_13",
           "name": "dado brodo",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_14",
@@ -1843,27 +1843,27 @@
         {
           "id": "bagigi_full_o_mydo5v0z",
           "name": "crema corpo",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_p_mydo5v0z",
           "name": "crema mani",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_q_mydo5v0z",
           "name": "cura lavatrice",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_r_mydo5v0z",
           "name": "dentifricio",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_s_mydo5v0z",
           "name": "deodorante armadio",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_t_mydo5v0z",
