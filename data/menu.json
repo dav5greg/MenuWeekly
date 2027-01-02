@@ -853,22 +853,22 @@
         {
           "id": "bagigi_mydnwl5z_1",
           "name": "acqua",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_2",
           "name": "acqua frizzante",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_3",
           "name": "acqua tonica",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_4",
           "name": "affettato",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_5",
@@ -1738,17 +1738,17 @@
         {
           "id": "bagigi_full_3_mydo5v0y",
           "name": "acido citrico",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_4_mydo5v0y",
           "name": "acqua micellare",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_5_mydo5v0y",
           "name": "alcool",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_6_mydo5v0y",
