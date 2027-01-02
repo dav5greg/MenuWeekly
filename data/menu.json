@@ -918,32 +918,32 @@
         {
           "id": "bagigi_mydnwl5z_e",
           "name": "brodo Star",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_f",
           "name": "bruschette",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_g",
           "name": "burro",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_h",
           "name": "cacao",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_i",
           "name": "camomilla",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_j",
           "name": "Campiello",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_mydnwl5z_k",
@@ -1798,7 +1798,7 @@
         {
           "id": "bagigi_full_f_mydo5v0y",
           "name": "brillantante",
-          "checked": false
+          "checked": true
         },
         {
           "id": "bagigi_full_g_mydo5v0z",
