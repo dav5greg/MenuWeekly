@@ -844,7 +844,883 @@
     {
       "id": "rc8wjecl5smydltvgu",
       "name": "Lista Bagigi",
-      "items": []
+      "items": [
+        {
+          "id": "bagigi_mydnwl5y_0",
+          "name": "aceto",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1",
+          "name": "acqua",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2",
+          "name": "acqua frizzante",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3",
+          "name": "acqua tonica",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4",
+          "name": "affettato",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_5",
+          "name": "anguria",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_6",
+          "name": "aperifresco",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_7",
+          "name": "avocado",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_8",
+          "name": "baiocchi",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_9",
+          "name": "balsen",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_a",
+          "name": "barrette ai cereali",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_b",
+          "name": "birra",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_c",
+          "name": "biscotti Greg",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_d",
+          "name": "biscotti Marta",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_e",
+          "name": "brodo Star",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_f",
+          "name": "bruschette",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_g",
+          "name": "burro",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_h",
+          "name": "cacao",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_i",
+          "name": "camomilla",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_j",
+          "name": "Campiello",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_k",
+          "name": "capperi",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_l",
+          "name": "caramelle",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_m",
+          "name": "carne",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_n",
+          "name": "carote",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_o",
+          "name": "ceci",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_p",
+          "name": "cereali",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_q",
+          "name": "cetriolini",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_r",
+          "name": "cioccolata calda",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_s",
+          "name": "cioccolata Lindt",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_t",
+          "name": "cioppini",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_u",
+          "name": "ciuccetti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_v",
+          "name": "Coca Cola",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_w",
+          "name": "concentrato di pomodoro",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_x",
+          "name": "cous cous",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_y",
+          "name": "crackers",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_z",
+          "name": "crauti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_10",
+          "name": "crostini",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_11",
+          "name": "cubetti salsiccia",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_12",
+          "name": "cubetti speck",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_13",
+          "name": "dado brodo",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_14",
+          "name": "emmental",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_15",
+          "name": "emmental a fette",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_16",
+          "name": "Estathé",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_17",
+          "name": "fagioli",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_18",
+          "name": "farina",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_19",
+          "name": "farina di cocco",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1a",
+          "name": "fette biscottate",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1b",
+          "name": "formaggio",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1c",
+          "name": "frutta fresca",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1d",
+          "name": "frutta secca",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1e",
+          "name": "funghi",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1f",
+          "name": "gelati",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1g",
+          "name": "gnocchi",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1h",
+          "name": "golosessi",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1i",
+          "name": "grana",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1j",
+          "name": "grissini",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1k",
+          "name": "hamburger",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1l",
+          "name": "insalata",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1m",
+          "name": "insalata capricciosa",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1n",
+          "name": "ketchup",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1o",
+          "name": "latte",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1p",
+          "name": "lievito",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1q",
+          "name": "lime",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1r",
+          "name": "loackerini",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1s",
+          "name": "macinato 500 gr",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1t",
+          "name": "maionese",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1u",
+          "name": "maizena",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1v",
+          "name": "marmellata",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1w",
+          "name": "mascarpone",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1x",
+          "name": "melanzane",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1y",
+          "name": "melone",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_1z",
+          "name": "mozzarella",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_20",
+          "name": "mozzarella pizza",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_21",
+          "name": "mozzarelline",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_22",
+          "name": "muffin",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_23",
+          "name": "noci",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_24",
+          "name": "Nutella",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_25",
+          "name": "olio",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_26",
+          "name": "olio semi",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_27",
+          "name": "olive",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_28",
+          "name": "olive nere",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_29",
+          "name": "olive taggiasche",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2a",
+          "name": "orecchiette",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2b",
+          "name": "origano",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2c",
+          "name": "orzo",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2d",
+          "name": "pancetta bacon",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2e",
+          "name": "pancetta coppata",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2f",
+          "name": "pancetta da grigliare",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2g",
+          "name": "pane grattugiato",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2h",
+          "name": "pane hot dog",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2i",
+          "name": "pane morbido Greg",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2j",
+          "name": "pane morbido Marta",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2k",
+          "name": "pane toast",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2l",
+          "name": "pane tramezzi",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2m",
+          "name": "panna",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2n",
+          "name": "panna da montare",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2o",
+          "name": "panna montata",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2p",
+          "name": "passato di verdure",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2q",
+          "name": "pasta",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2r",
+          "name": "pasta acciughe",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2s",
+          "name": "pasta fresca",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2t",
+          "name": "pasta per pizza",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2u",
+          "name": "pasta sfoglia",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2v",
+          "name": "pastine Greg",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2w",
+          "name": "pastine Marta",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2x",
+          "name": "patate",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2y",
+          "name": "patate fritte surgelate",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_2z",
+          "name": "patatine",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_30",
+          "name": "pepe",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_31",
+          "name": "peperone",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_32",
+          "name": "pesce",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_33",
+          "name": "petto di pollo",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_34",
+          "name": "piadine",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_35",
+          "name": "piatto pronto Greg",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_36",
+          "name": "piselli",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_37",
+          "name": "polenta",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_38",
+          "name": "pollo pronto",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_39",
+          "name": "pomodori",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3a",
+          "name": "pomodorini",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3b",
+          "name": "pomodoro con basilico",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3c",
+          "name": "popcorn",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3d",
+          "name": "porro",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3e",
+          "name": "prezzemolo",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3f",
+          "name": "prosciutto cotto",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3g",
+          "name": "ricotta",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3h",
+          "name": "Ringo",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3i",
+          "name": "RioMare tonno e piselli / fagioli",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3j",
+          "name": "riso",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3k",
+          "name": "riso basmati",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3l",
+          "name": "rosmarino",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3m",
+          "name": "salamino piccante",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3n",
+          "name": "sale grosso",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3o",
+          "name": "sale per carne",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3p",
+          "name": "salmone",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3q",
+          "name": "salsa barbecue",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3r",
+          "name": "salsa cocktail",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3s",
+          "name": "salsa di soia",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3t",
+          "name": "salsa sriracha",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3u",
+          "name": "salsa yogurt",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3v",
+          "name": "salsicce",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3w",
+          "name": "savoiardi",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3x",
+          "name": "sbiffia",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3y",
+          "name": "schiacciatine",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_3z",
+          "name": "scrikki",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_40",
+          "name": "sfilacci",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_41",
+          "name": "sfogliatine",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_42",
+          "name": "sottilette",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_43",
+          "name": "sottilette cheddar",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_44",
+          "name": "spaghetti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_45",
+          "name": "spaghetti di riso",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_46",
+          "name": "speck",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_47",
+          "name": "stracchino",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_48",
+          "name": "succo di limone",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_49",
+          "name": "sughi pronti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4a",
+          "name": "sugo pesce",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4b",
+          "name": "tagliata",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4c",
+          "name": "taralli",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4d",
+          "name": "tè arancia e zenzero",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4e",
+          "name": "tè bustine",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4f",
+          "name": "tè mango avocado",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4g",
+          "name": "tigelle",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4h",
+          "name": "tisane",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4i",
+          "name": "togo / gocciole finger",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4j",
+          "name": "tomini",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4k",
+          "name": "tonno",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4l",
+          "name": "tonno al peperoncino",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4m",
+          "name": "tortellini",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4n",
+          "name": "uova",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4o",
+          "name": "verdura",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4p",
+          "name": "verdure grigliate",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4q",
+          "name": "vino",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4r",
+          "name": "vitello tonnato",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4s",
+          "name": "wurstel",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4t",
+          "name": "yogurt",
+          "checked": false
+        },
+        {
+          "id": "bagigi_mydnwl5z_4u",
+          "name": "zucchero a velo",
+          "checked": false
+        }
+      ]
     },
     {
       "id": "rr0x7g6xzodmydn3117",
