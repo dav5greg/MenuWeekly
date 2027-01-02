@@ -2140,7 +2140,7 @@
         {
           "id": "viaggio_mydondue_0",
           "name": "borraccia",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_1",
@@ -2195,7 +2195,7 @@
         {
           "id": "viaggio_mydondue_b",
           "name": "biancheria intima",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_c",
@@ -2315,12 +2315,12 @@
         {
           "id": "viaggio_mydondue_z",
           "name": "balsamo per capelli",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_10",
           "name": "bagnoschiuma (olio della macchina)",
-          "checked": false
+          "checked": true
         }
       ]
     }
