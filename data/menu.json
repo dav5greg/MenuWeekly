@@ -1719,6 +1719,366 @@
           "id": "bagigi_mydnwl5z_4u",
           "name": "zucchero a velo",
           "checked": false
+        },
+        {
+          "id": "bagigi_full_0_mydo5v0y",
+          "name": "acchiappacolore",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1_mydo5v0y",
+          "name": "ace gentile",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_2_mydo5v0y",
+          "name": "acetone",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_3_mydo5v0y",
+          "name": "acido citrico",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_4_mydo5v0y",
+          "name": "acqua micellare",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_5_mydo5v0y",
+          "name": "alcool",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_6_mydo5v0y",
+          "name": "ammorbidente",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_7_mydo5v0y",
+          "name": "anticalcare lavatrice",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_8_mydo5v0y",
+          "name": "assorbenti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_9_mydo5v0y",
+          "name": "bagnoschiuma",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_a_mydo5v0y",
+          "name": "balsamo",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_b_mydo5v0y",
+          "name": "batterie",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_c_mydo5v0y",
+          "name": "bialcol",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_d_mydo5v0y",
+          "name": "bibite",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_e_mydo5v0y",
+          "name": "bicarbonato",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_f_mydo5v0y",
+          "name": "brillantante",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_g_mydo5v0z",
+          "name": "candeggina",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_h_mydo5v0z",
+          "name": "carta forno in fogli",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_i_mydo5v0z",
+          "name": "carta friggitrice aria",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_j_mydo5v0z",
+          "name": "carta igienica",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_k_mydo5v0z",
+          "name": "carta stagnola",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_l_mydo5v0z",
+          "name": "cerotti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_m_mydo5v0z",
+          "name": "collutorio",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_n_mydo5v0z",
+          "name": "cotton fioc",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_o_mydo5v0z",
+          "name": "crema corpo",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_p_mydo5v0z",
+          "name": "crema mani",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_q_mydo5v0z",
+          "name": "cura lavatrice",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_r_mydo5v0z",
+          "name": "dentifricio",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_s_mydo5v0z",
+          "name": "deodorante armadio",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_t_mydo5v0z",
+          "name": "deodorante lavastoviglie",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_u_mydo5v0z",
+          "name": "deodorante Marta",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_v_mydo5v0z",
+          "name": "Deodorante Pearl and Beauty",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_w_mydo5v0z",
+          "name": "detergente intimo",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_x_mydo5v0z",
+          "name": "detersivo capi sportivi",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_y_mydo5v0z",
+          "name": "detersivo delicati",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_z_mydo5v0z",
+          "name": "detersivo lavastoviglie",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_10_mydo5v0z",
+          "name": "detersivo lavatrice",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_11_mydo5v0z",
+          "name": "detersivo piatti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_12_mydo5v0z",
+          "name": "dischetti di cotone",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_13_mydo5v0z",
+          "name": "fazzoletti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_14_mydo5v0z",
+          "name": "filo interdentale",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_15_mydo5v0z",
+          "name": "gel igienizzante mani",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_16_mydo5v0z",
+          "name": "guanti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_17_mydo5v0z",
+          "name": "guanti piatti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_18_mydo5v0z",
+          "name": "igienizzante lavatrice",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_19_mydo5v0z",
+          "name": "mr muscolo",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1a_mydo5v0z",
+          "name": "palline profumate lenor",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1b_mydo5v0z",
+          "name": "pellicola",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1c_mydo5v0z",
+          "name": "perlana",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1d_mydo5v0z",
+          "name": "Philadelphia",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1e_mydo5v0z",
+          "name": "profumatore zona bidoni",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1f_mydo5v0z",
+          "name": "profumatori armadio",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1g_mydo5v0z",
+          "name": "retro tallone",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1h_mydo5v0z",
+          "name": "ricarica sapone",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1i_mydo5v0z",
+          "name": "sacchetti bagno",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1j_mydo5v0z",
+          "name": "sacchetti plastica",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1k_mydo5v0z",
+          "name": "sacchetti secco",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1l_mydo5v0z",
+          "name": "sacchetti umido",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1m_mydo5v0z",
+          "name": "sale lavastoviglie",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1n_mydo5v0z",
+          "name": "salvaslip",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1o_mydo5v0z",
+          "name": "salviette igienizzanti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1p_mydo5v0z",
+          "name": "scottex",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1q_mydo5v0z",
+          "name": "shampoo",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1r_mydo5v0z",
+          "name": "spray bagno",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1s_mydo5v0z",
+          "name": "spray per ghiaccio",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1t_mydo5v0z",
+          "name": "spugna piatti",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1u_mydo5v0z",
+          "name": "striscie depilatorie viso",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1v_mydo5v0z",
+          "name": "swiffer",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1w_mydo5v0z",
+          "name": "tegoline",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1x_mydo5v0z",
+          "name": "testine spazzolino",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1y_mydo5v0z",
+          "name": "tovaglioli di carta",
+          "checked": false
+        },
+        {
+          "id": "bagigi_full_1z_mydo5v0z",
+          "name": "wc net",
+          "checked": false
         }
       ]
     },
