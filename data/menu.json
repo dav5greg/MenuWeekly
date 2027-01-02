@@ -2085,7 +2085,53 @@
     {
       "id": "rr0x7g6xzodmydn3117",
       "name": "Lista Rossetto",
-      "items": []
+      "items": [
+        {
+          "id": "rossetto_mydoh16r_0",
+          "name": "acqua",
+          "checked": false
+        },
+        {
+          "id": "rossetto_mydoh16r_1",
+          "name": "birra",
+          "checked": false
+        },
+        {
+          "id": "rossetto_mydoh16r_2",
+          "name": "acqua frizzante",
+          "checked": false
+        },
+        {
+          "id": "rossetto_mydoh16r_3",
+          "name": "bibite",
+          "checked": false
+        },
+        {
+          "id": "rossetto_mydoh16r_4",
+          "name": "detersivi",
+          "checked": false
+        },
+        {
+          "id": "rossetto_mydoh16r_5",
+          "name": "thè",
+          "checked": false
+        },
+        {
+          "id": "rossetto_mydoh16r_6",
+          "name": "rompigetto",
+          "checked": false
+        },
+        {
+          "id": "rossetto_mydoh16r_7",
+          "name": "mr muscolo",
+          "checked": false
+        },
+        {
+          "id": "rossetto_mydoh16r_8",
+          "name": "acqua tonica",
+          "checked": false
+        }
+      ]
     },
     {
       "id": "d5jap9lxotomydnyp5r",
