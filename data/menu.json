@@ -2205,7 +2205,7 @@
         {
           "id": "viaggio_mydondue_d",
           "name": "detergente intimo",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_e",
@@ -2240,17 +2240,17 @@
         {
           "id": "viaggio_mydondue_k",
           "name": "federe per roba sporca",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_l",
           "name": "doppie ciabatte",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_m",
           "name": "deodorante scarpe",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_n",
