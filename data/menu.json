@@ -2145,7 +2145,7 @@
         {
           "id": "viaggio_mydondue_1",
           "name": "salvaslip",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_2",
@@ -2160,7 +2160,7 @@
         {
           "id": "viaggio_mydondue_4",
           "name": "pigiami",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_5",
@@ -2220,7 +2220,7 @@
         {
           "id": "viaggio_mydondue_g",
           "name": "portafoglio, patente, carta d'identità",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_h",
@@ -2275,12 +2275,12 @@
         {
           "id": "viaggio_mydondue_r",
           "name": "piastra",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_s",
           "name": "phon",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_t",
