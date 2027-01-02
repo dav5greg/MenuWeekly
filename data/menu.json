@@ -2185,7 +2185,7 @@
         {
           "id": "viaggio_mydondue_9",
           "name": "dentifricio",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_a",
@@ -2200,7 +2200,7 @@
         {
           "id": "viaggio_mydondue_c",
           "name": "deodorante",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_d",
@@ -2285,7 +2285,7 @@
         {
           "id": "viaggio_mydondue_t",
           "name": "crema solare",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_u",
