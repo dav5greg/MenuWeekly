@@ -2175,12 +2175,12 @@
         {
           "id": "viaggio_mydondue_7",
           "name": "calzini",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_8",
           "name": "caricabatterie vari",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_9",
@@ -2265,7 +2265,7 @@
         {
           "id": "viaggio_mydondue_p",
           "name": "cibo",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_q",
@@ -2290,12 +2290,12 @@
         {
           "id": "viaggio_mydondue_u",
           "name": "costumi",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_v",
           "name": "cappello",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_w",
