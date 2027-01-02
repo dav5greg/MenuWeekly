@@ -2094,7 +2094,7 @@
         {
           "id": "rossetto_mydoh16r_1",
           "name": "birra",
-          "checked": false
+          "checked": true
         },
         {
           "id": "rossetto_mydoh16r_2",
@@ -2104,32 +2104,32 @@
         {
           "id": "rossetto_mydoh16r_3",
           "name": "bibite",
-          "checked": false
+          "checked": true
         },
         {
           "id": "rossetto_mydoh16r_4",
           "name": "detersivi",
-          "checked": false
+          "checked": true
         },
         {
           "id": "rossetto_mydoh16r_5",
           "name": "thè",
-          "checked": false
+          "checked": true
         },
         {
           "id": "rossetto_mydoh16r_6",
           "name": "rompigetto",
-          "checked": false
+          "checked": true
         },
         {
           "id": "rossetto_mydoh16r_7",
           "name": "mr muscolo",
-          "checked": false
+          "checked": true
         },
         {
           "id": "rossetto_mydoh16r_8",
           "name": "acqua tonica",
-          "checked": false
+          "checked": true
         }
       ]
     },
