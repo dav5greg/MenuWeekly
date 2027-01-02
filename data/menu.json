@@ -2150,7 +2150,7 @@
         {
           "id": "viaggio_mydondue_2",
           "name": "medicine",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_3",
@@ -2190,7 +2190,7 @@
         {
           "id": "viaggio_mydondue_a",
           "name": "magliette",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_b",
@@ -2225,7 +2225,7 @@
         {
           "id": "viaggio_mydondue_h",
           "name": "orologio",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_i",
@@ -2235,7 +2235,7 @@
         {
           "id": "viaggio_mydondue_j",
           "name": "pantaloncini/flanella",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_k",
@@ -2300,7 +2300,7 @@
         {
           "id": "viaggio_mydondue_w",
           "name": "maglione",
-          "checked": false
+          "checked": true
         },
         {
           "id": "viaggio_mydondue_x",
